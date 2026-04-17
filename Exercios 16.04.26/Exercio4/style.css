@@ -1,0 +1,167 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+header {
+    background-color: #3498db;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+}
+
+header section div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header img {
+    max-width: 50px;
+    height: auto;
+    margin-right: 10px;
+}
+
+.menu-lateral {
+    background-color: #34495e;
+    color: white;
+    width: 200px;
+    padding: 20px 0;
+    margin: 0 auto;
+}
+
+.menu-lateral ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.menu-lateral li {
+    cursor: pointer;
+}
+
+main {
+    display: flex;
+    flex: 1;
+}
+
+.categorias {
+    background-color: #ecf0f1;
+    width: 200px;
+    padding: 20px;
+}
+
+.categorias ul {
+    list-style: none;
+    padding: 0;
+}
+
+.categorias li {
+    padding: 10px 0;
+    cursor: pointer;
+    border-bottom: 1px solid #bdc3c7;
+}
+
+.conteudo {
+    flex: 1;
+    padding: 20px;
+}
+
+.descricao {
+    background-color: #f8f9fa;
+    padding: 40px;
+    text-align: center;
+}
+
+.descricao h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.descricao h2 {
+    font-size: 1.2em;
+    color: #7f8c8d;
+}
+
+.post {
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin: 20px 0;
+    background-color: #fff;
+}
+
+.post h2 {
+    color: #3498db;
+    margin-bottom: 5px;
+}
+
+.post p {
+    margin-bottom: 10px;
+}
+
+button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+.posts-recentes {
+    margin-top: 40px;
+}
+
+.posts-recentes h2 {
+    color: #2c3e50;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 10px;
+}
+
+.posts-recentes ul {
+    list-style: disc;
+    padding-left: 20px;
+}
+
+footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: auto;
+}
+
+@media (max-width: 768px) {
+    main {
+        flex-direction: column;
+    }
+    
+    .categorias {
+        width: 100%;
+    }
+    
+    .menu-lateral {
+        width: 100%;
+    }
+    
+    .menu-lateral ul {
+        flex-wrap: wrap;
+    }
+}
